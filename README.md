@@ -1,5 +1,5 @@
 # Hi there, I'm Nathan Camilo 👋
-### Backend Developer | PHP (Laravel) | .NET | Node.js | SQL | AWS
+### Backend Developer | PHP (Laravel) | PYTHON | .NET | Node.js | SQL | AWS
 📍 Goiânia, Goiás, Brazil
 
 <p align="left">
